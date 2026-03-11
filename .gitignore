@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Build / IDE
+build/
+dist/
+bin/
+.buildozer/
+
+
+# Temporary files created by the app
+temp_frame*.jpg
+preview_cache.png
+stitched_temp.pdf
+*_stitched.pdf
+temp_source.mp4
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

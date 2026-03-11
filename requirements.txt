@@ -1,0 +1,6 @@
+kivy>=2.3.0
+kivymd>=1.2.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.2.0
+pyinstaller>=6.4.0
