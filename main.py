@@ -179,7 +179,7 @@ ScreenManager:
                         MDTextField:
                             id: min_motion
                             hint_text: "Min Motion"
-                            text: "0.0"
+                            text: "10.0"
                             helper_text: "Ignore < X px"
                             helper_text_mode: "persistent"
                             line_color_normal: 0.5, 0.5, 0.5, 1
